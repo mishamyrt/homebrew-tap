@@ -1,6 +1,6 @@
 cask "srez" do
-  version "1.1.0"
-  sha256 "3995c0c85e9b51e34bb7df413724acb24299c27337e6a9b99d414acbf89043e2"
+  version "1.2.0"
+  sha256 "505907ec3c07ac4ea03036d49ace8c7ccdae755027ab54ee0d8488f87646a78f"
 
   url "https://github.com/mishamyrt/srez/releases/download/v#{version}/Srez-v#{version}-macos-arm64.zip"
   name "Srez"
@@ -8,7 +8,7 @@ cask "srez" do
   homepage "https://github.com/mishamyrt/srez"
 
   depends_on arch: :arm64
-  depends_on macos: :sonoma
+  depends_on macos: :tahoe
 
   app "Srez.app"
 
