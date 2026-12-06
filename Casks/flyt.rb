@@ -1,6 +1,6 @@
 cask "flyt" do
-  version "0.1.0"
-  sha256 "702b315d2ab02e5ac753657cb427d8e07c67a43d46f7ba9ebd799e626fd5092b"
+  version "0.2.0"
+  sha256 "a3c328cf472397ed063d7068fbf65bad57baa7a5dbeb9ed4f3d1c603988f88e7"
 
   url "https://github.com/mishamyrt/flyt/releases/download/v#{version}/Flyt-macos.zip"
   name "Flyt"
