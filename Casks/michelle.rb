@@ -1,8 +1,8 @@
 cask "michelle" do
-  version "0.4.1"
-  sha256 "fc9c10862a147a39fa58f5c0ca452eb2844c930712ab7f4f6a13257e047ca1da"
+  version "0.4.2"
+  sha256 "480c0eb4ab5c6d8fcce631ecfe282c228f58f95b6e73ea9b4b658b3ef85f5dfb"
 
-  url "https://github.com/mishamyrt/michelle/releases/download/v0.4.1/Michelle-0.4.1.dmg"
+  url "https://github.com/mishamyrt/michelle/releases/download/v0.4.2/Michelle-0.4.2.dmg"
   name "Michelle"
   desc "Native macOS client for local coding agents"
   homepage "https://github.com/mishamyrt/michelle"
