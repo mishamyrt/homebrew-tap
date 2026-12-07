@@ -1,8 +1,8 @@
 cask "tifon" do
-  version "0.1.0"
-  sha256 "5a60731bdb6d17258a2e07e0bca6a5dd84b071485052bc46a0f0d5dcc2c3ae9f"
+  version "0.1.1"
+  sha256 "2e25fd39f3f81260d3e05f119de99736d62f5466888d1540c6ef3203e6b88227"
 
-  url "https://github.com/mishamyrt/tifon/releases/download/v0.1.0/Tifon.zip"
+  url "https://github.com/mishamyrt/tifon/releases/download/v0.1.1/Tifon.zip"
   name "Tifon"
   desc "TIFF and BigTIFF viewer for orthophotos"
   homepage "https://github.com/mishamyrt/tifon"
