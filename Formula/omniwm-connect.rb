@@ -1,9 +1,9 @@
 class OmniwmConnect < Formula
   desc "Connect Android phones to macOS over KDE Connect"
   homepage "https://github.com/mishamyrt/omniwm-connect"
-  url "https://github.com/mishamyrt/omniwm-connect/releases/download/v0.1.0/omniwm-connect_v0.1.0_darwin_arm64.tar.gz"
-  version "0.1.0"
-  sha256 "e12b7aa23e3b48fbd8d361ca6d016afe6759d5a49a8a22c231cc24d41c13d07f"
+  url "https://github.com/mishamyrt/omniwm-connect/releases/download/v0.1.1/omniwm-connect_v0.1.1_darwin_arm64.tar.gz"
+  version "0.1.1"
+  sha256 "57fc10596a7f13478b3c0835cb0b59e193bfe04f514218d1d1da389acd9fe4ba"
 
   depends_on arch: :arm64
   depends_on macos: :tahoe
